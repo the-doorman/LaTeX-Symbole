@@ -74,7 +74,9 @@
   "index": "_{}",
   "unter": "_{}",
   "potenz": "^{}",
-  "über": "^{}"
+  "über": "^{}",
   "logarithmus": "\\log",
-  "log": "\\log"
+  "log": "\\log",
+  "aufrundungs klammer": "\\lceil \\rceil",
+  "umgekehrte l klammer": "\\lceil \\rceil"
 }
