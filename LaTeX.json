@@ -83,5 +83,6 @@
   "umgekehrte l klammer": "\\lceil \\rceil",
   "für alle quantor": "\\for all",
   "mindestens ein quantor": "\\exists",
-  "existiert": "\\exists"
+  "existiert": "\\exists",
+  "kartesisches produkt": "\\times"
 }
