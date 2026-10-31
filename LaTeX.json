@@ -80,5 +80,8 @@
   "logarithmus": "\\log",
   "log": "\\log",
   "aufrundungs klammer": "\\lceil \\rceil",
-  "umgekehrte l klammer": "\\lceil \\rceil"
+  "umgekehrte l klammer": "\\lceil \\rceil",
+  "für alle quantor": "\\for all",
+  "mindestens ein quantor": "\\exists",
+  "existiert": "\\exists"
 }
