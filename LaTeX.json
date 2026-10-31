@@ -96,5 +96,7 @@
   "defination": ["\\to", "\\rightarrow"],
   "konkatenation": "\\circ",
   "verkettung": "\\circ",
-  "kreis": "\\circ"
+  "kreis": "\\circ",
+  "komplement": "\\overline{}",
+  "strich oben": "\\overline{}"
 }
