@@ -37,6 +37,7 @@
   "klein delta": "\\delta",
   "klein epsilon 1": "\\epsilon",
   "klein epsilon 2": "\\varepsilon",
+  "leeres wort": "\\varepsilon",
   "klein zeta": "\\zeta",
   "klein eta": "\\eta",
   "klein theta 1": "\\theta",
@@ -84,5 +85,14 @@
   "für alle quantor": "\\for all",
   "mindestens ein quantor": "\\exists",
   "existiert": "\\exists",
-  "kartesisches produkt": "\\times"
+  "kartesisches produkt": "\\times",
+  "abbildung": "\\mapsto",
+  "bildet ab": "\\mapsto",
+  "zuordnung": "\\mapsto",
+  "pfeil nach rechts": ["\\to", "\\rightarrow"],
+  "rechtspfeil": ["\\to", "\\rightarrow"],
+  "gegen": ["\\to", "\\rightarrow"],
+  "definiert": ["\\to", "\\rightarrow"],
+  "defination": ["\\to", "\\rightarrow"]
+
 }
