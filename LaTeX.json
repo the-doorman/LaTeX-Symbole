@@ -93,6 +93,8 @@
   "rechtspfeil": ["\\to", "\\rightarrow"],
   "gegen": ["\\to", "\\rightarrow"],
   "definiert": ["\\to", "\\rightarrow"],
-  "defination": ["\\to", "\\rightarrow"]
-
+  "defination": ["\\to", "\\rightarrow"],
+  "konkatenation": "\\circ",
+  "verkettung": "\\circ",
+  "kreis": "\\circ"
 }
