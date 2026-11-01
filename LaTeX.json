@@ -98,5 +98,7 @@
   "verkettung": "\\circ",
   "kreis": "\\circ",
   "komplement": "\\overline{}",
-  "strich oben": "\\overline{}"
+  "strich oben": "\\overline{}",
+  "differenz": "\\triangle",
+  "dreieck": "\\triangle"
 }
