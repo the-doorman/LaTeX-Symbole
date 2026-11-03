@@ -100,5 +100,7 @@
   "komplement": "\\overline{}",
   "strich oben": "\\overline{}",
   "differenz": "\\triangle",
-  "dreieck": "\\triangle"
+  "dreieck": "\\triangle",
+  "leer": "\\emptyset",
+  "leere menge": "\\emptyset"
 }
