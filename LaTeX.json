@@ -102,5 +102,9 @@
   "differenz": "\\triangle",
   "dreieck": "\\triangle",
   "leer": "\\emptyset",
-  "leere menge": "\\emptyset"
+  "leere menge": "\\emptyset",
+  "überstrich": "\\overline{}",
+  "strich drüber": "\\overline{}",
+  "gegenteil": "\\overline{}",
+  "alles außer": "\\overline{}"
 }
