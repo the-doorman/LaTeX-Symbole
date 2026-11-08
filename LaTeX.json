@@ -106,5 +106,7 @@
   "überstrich": "\\overline{}",
   "strich drüber": "\\overline{}",
   "gegenteil": "\\overline{}",
-  "alles außer": "\\overline{}"
+  "alles außer": "\\overline{}",
+  "sprachfunktion": "\\mathcal{L]",
+  "groß l funktion": "\\mathcal{L]"
 }
