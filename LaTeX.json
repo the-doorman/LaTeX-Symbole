@@ -111,5 +111,7 @@
   "groß l funktion": "\\mathcal{L]",
   "dach": "\\hat{f}",
   "hut": "\\hat{f}",
-  "hat": "\\hat{f}"
+  "hat": "\\hat{f}",
+  "xor": "\\oplus",
+  "exclusive or" "\\oplus"
 }
